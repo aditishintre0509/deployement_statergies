@@ -18,4 +18,4 @@ spec:
         - name: recreate-container
           image: mayurpandit25/ecommerce-cartify:v1.0 
           ports: 
-            -containerPort: 80
+            - containerPort: 80
