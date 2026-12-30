@@ -13,7 +13,7 @@ spec:
         app: green
     spec:
       containers:
-        - name: green_container
+        - name: green-container
           image: mayurpandit25/ecommerce-cartify:v2.0
           ports:
             - containerPort: 80
