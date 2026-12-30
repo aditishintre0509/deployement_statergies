@@ -9,7 +9,7 @@ spec:
       app: green
   template:
     metadata:
-      Labels:
+      labels:
         app: green
     spec:
       containers:
